@@ -133,16 +133,18 @@ This 1.75inch Pcb allows The main brain the CM4 or compute module 4 to communica
 | Head PCB (Display) components | $23.97 |
 | **Complete component BOM** | **$80.64** |
 
-# SmartOdo B4 — Base and Head Bill of Materials
+# SmartOdo B4 — Base and Head Bill of Materials For #d printing and Pcb
 
 ## Cost Summary
 
-| Section | Total Cost (USD) |
-|---|---:|
-| Base PCB (Body) components | $56.67 |
-| Head PCB (Display) components | $23.97 |
-| **Complete component BOM** | **$80.64** |
+| Component | Quantity | Cost per Unit | Total Cost |
+|---|---:|---:|---:|
+| Base PCB (Body) | 1 | $8.00 | $8.00 |
+| Head PCB (Display) | 1 | $8.00 | $8.00 |
+| 3D Printing (Enclosure) | 1 | $49.12 | $49.12 |
+| **Total** | **3** | | **$65.12** |
 
 > PCB manufacturing and 3D-printing costs are tracked separately.
+> I got these quota from JLCPCB and PCBway so I guess its verified
 
 
