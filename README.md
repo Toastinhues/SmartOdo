@@ -58,7 +58,7 @@ This 1.75inch Pcb allows The main brain the CM4 or compute module 4 to communica
 
 [Build Instructions](https://github.com/Toastinhues/SmartOdo/blob/main/Build%20Instructions.md)
 
-[3D models/Files](https://github.com/Toastinhues/SmartOdo/blob/main/3D_Models)
+[3D models/Files](https://github.com/Toastinhues/SmartOdo/tree/main/3D%20model)
 
 ## BOM
 
