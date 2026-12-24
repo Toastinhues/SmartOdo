@@ -6,7 +6,7 @@
 1. Get the PCBs for the SmartOdo; both of them—getting one of them is stupid
 2. Print all the files given in the repository in PETG for strength 
 3. Buy all the components and solder them onto the board
-4. After soldering, attach the Compute Module 4 onto another carrier board that just needs USB ( you can find one for 15$ I mean I have one )
+4. After soldering, attach the Compute Module 4 onto another carrier board that just needs USB (you can find one for 15$ I mean I have one)
 5. Now code the CM4 using the Type-C port on it through the files given in the repository
 6. After coding and downloading the software on the board, take out the CM4 from the coding carrier board
 7. Now attach it to the SmartOdo carrier Board
