@@ -62,6 +62,8 @@ This 1.75inch Pcb allows The main brain the CM4 or compute module 4 to communica
 
 ## BOM
 
+## Full Component BOM
+
 | Component | Manufacturer | Manufacturer part number | Value or connection | Base qty | Head qty | Total qty | Unit USD | Base USD | Head USD | Line USD | Price basis | Part link | Supplier search | Base references | Head references | KiCad footprint | Price source | Price reference link | Stock at lookup (blank = unknown) | Budget comparator only | Sourcing notes | Checked on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.3 V LDO | Diodes Inc. | AP2112K-3.3TRG1 | AP2112K-3.3 | 0 | 1 | 1 | 0.29 | 0.0 | 0.29 | 0.29 | Qty 1 listing | https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746 | https://www.digikey.com/en/products/result?keywords=AP2112K-3.3TRG1 |  | U502 | Package_TO_SOT_SMD:SOT-23-5 | DigiKey US | https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746 | 166030 |  |  | 2026-12-24 |
@@ -123,6 +125,24 @@ This 1.75inch Pcb allows The main brain the CM4 or compute module 4 to communica
 | VBUS TVS | Littelfuse | SMBJ5.0CA | SMBJ5.0CA | 1 | 1 | 2 | 0.58 | 0.58 | 0.58 | 1.16 | Qty 1 listing | https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ5-0CA/285952 | https://www.digikey.com/en/products/result?keywords=SMBJ5.0CA | D323 | D508 | Diode_SMD:D_SMB | DigiKey US | https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ5-0CA/285952 | 0 |  | Zero stock at listed supplier; recheck. | 2026-12-24 |
 | Wheel and crank headers | JST | B3B-XH-A(LF)(SN) | CRANK / WHEEL | 2 | 0 | 2 | 0.13 | 0.26 | 0.0 | 0.26 | Qty 1 listing | https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046 | https://www.digikey.com/en/products/result?keywords=B3B-XH-A%28LF%29%28SN%29 | J403, J404 |  | Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical | DigiKey US | https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046 | 10550 |  |  | 2026-12-24 |
 
+## Cost Summary
 
+| Section | Total Cost (USD) |
+|---|---:|
+| Base PCB (Body) components | $56.67 |
+| Head PCB (Display) components | $23.97 |
+| **Complete component BOM** | **$80.64** |
+
+# SmartOdo B4 — Base and Head Bill of Materials
+
+## Cost Summary
+
+| Section | Total Cost (USD) |
+|---|---:|
+| Base PCB (Body) components | $56.67 |
+| Head PCB (Display) components | $23.97 |
+| **Complete component BOM** | **$80.64** |
+
+> PCB manufacturing and 3D-printing costs are tracked separately.
 
 
