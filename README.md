@@ -147,4 +147,7 @@ This 1.75inch Pcb allows The main brain the CM4 or compute module 4 to communica
 > PCB manufacturing and 3D-printing costs are tracked separately.
 > I got these quota from JLCPCB and PCBway so I guess its verified
 
+# Software Pack for SmartOdo ( Vibe Coded didnt have enough time )
+
+**[Software-Packs](https://github.com/Toastinhues/SmartOdo/releases/tag/SmartOdo)**
 
