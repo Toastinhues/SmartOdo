@@ -151,3 +151,4 @@ This 1.75inch Pcb allows The main brain the CM4 or compute module 4 to communica
 
 **[Software-Packs](https://github.com/Toastinhues/SmartOdo/releases/tag/SmartOdo)**
 
+**OKay Since I dont have access to the best AI models[ im broke :( ] this was made using sonnet 5.6 and good prompting and took me an entire day to make plus I had to copy and paste all the code and create the file structure my self so have some pity on me**
